@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>صدقة جارية | الحاجة هنية علي سالم - رحمة الله عليها</title>
+    <!-- Google Fonts: Elegant Arabic & English -->
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS + Base custom overrides -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome 6 (free icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Cairo', 'Amiri', sans-serif;
+            background-color: #fafaf5;
+            scroll-behavior: smooth;
+        }
+        /* Islamic Geometric Pattern Background for Hero */
+        .geometric-bg {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 800'%3E%3Cdefs%3E%3Cpattern id='geom' patternUnits='userSpaceOnUse' width='100' height='100' patternTransform='scale(0.6)'%3E%3Cpath d='M50 0 L100 50 L50 100 L0 50 Z' fill='none' stroke='%23c7a44b' stroke-width='0.6' opacity='0.25'/%3E%3Ccircle cx='50' cy='50' r='8' fill='%23c7a44b' opacity='0.1'/%3E%3Cpath d='M0 0 L100 100 M100 0 L0 100' stroke='%23c7a44b' stroke-width='0.4' opacity='0.2'/%3E%3C/pattern%3E%3C/defs%3E%3Crect width='100%25' height='100%25' fill='url(%23geom)'/%3E%3C/svg%3E");
+            background-repeat: repeat;
+            background-size: auto;
+            background-color: #0a2f2a;
+            position: relative;
+            z-index: 0;
+        }
+        .geometric-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 20% 40%, rgba(0,0,0,0.2) 0%, rgba(10,47,42,0.8) 100%);
+            z-index: -1;
+        }
+        .hero-overlay {
+            background: rgba(10, 47, 42, 0.65);
+        }
+        .gold-text {
+            color: #e6c87b;
+        }
+        .gold-border {
+            border-color: #e6c87b;
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 25px 35px -12px rgba(0, 0, 0, 0.15);
+        }
+        .btn-copy {
+            transition: background 0.2s ease;
+        }
+        .audio-custom {
+            background: #fefaf0;
+            border-radius: 2rem;
+            padding: 0.5rem 1rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        audio::-webkit-media-controls-panel {
+            background-color: #faf3e0;
+        }
+        .dua-card {
+            background: rgba(255, 255, 245, 0.95);
+            border-right: 4px solid #e6c87b;
+        }
+        .footer-link i {
+            transition: color 0.2s ease, transform 0.2s ease;
+        }
+        .footer-link:hover i {
+            color: #e6c87b;
+            transform: translateY(-3px);
+        }
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 1.8rem;
+                line-height: 2.5rem;
+            }
+        }
+        .surah-card {
+            border-bottom: 2px solid #e6c87b30;
+            transition: all 0.2s;
+        }
+        .surah-card:hover {
+            background-color: #ffffff;
+            border-bottom-color: #e6c87b;
+        }
+        /* verse fade-in */
+        .verse-container {
+            animation: gentleFade 1.2s ease-out;
+        }
+        @keyframes gentleFade {
+            0% { opacity: 0; transform: translateY(8px);}
+            100% { opacity: 1; transform: translateY(0);}
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- ================= HEADER / HERO SECTION with opening verse ================= -->
+    <section class="relative geometric-bg text-white overflow-hidden">
+        <div class="hero-overlay absolute inset-0"></div>
+        <div class="relative z-10 px-6 py-20 md:py-32 max-w-5xl mx-auto text-center">
+            <!-- Opening verse: كل نفس ذائقة الموت -->
+            <div class="verse-container mb-8 inline-block bg-black/20 backdrop-blur-md px-6 py-4 rounded-2xl border border-white/20">
+                <p class="text-2xl md:text-3xl lg:text-4xl font-bold leading-relaxed" style="font-family: 'Amiri', serif;">
+                    ﴿ كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ ۗ وَإِنَّمَا تُوَفَّوْنَ أُجُورَكُمْ يَوْمَ الْقِيَامَةِ ۖ ﴾
+                </p>
+                <p class="text-sm text-gold-300 mt-2">[ سورة آل عمران - 185 ]</p>
+            </div>
+            <div class="inline-block mb-6">
+                <div class="w-20 h-1 bg-gradient-to-r from-transparent via-gold-500 to-transparent mx-auto" style="background: linear-gradient(90deg, transparent, #e6c87b, transparent); height: 2px;"></div>
+            </div>
+            <h1 class="text-3xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6 hero-title" style="font-family: 'Amiri', serif;">
+                صدقة جارية على روح المغفور لها بإذن الله:<br>
+                <span class="gold-text text-4xl md:text-6xl inline-block mt-2">الحاجة هنية علي سالم</span>
+            </h1>
+            <div class="w-24 h-0.5 bg-gold-500 mx-auto my-6" style="background-color:#e6c87b;"></div>
+            <p class="text-lg md:text-2xl font-light max-w-2xl mx-auto leading-relaxed text-[#f3efdc]">
+                اللهم اجعل ما نقدمه من خير وذكرى في ميزان حسناتها، ونورًا في قبرها، ورفعة في عليين.
+            </p>
+            <div class="mt-8">
+                <span class="inline-block px-6 py-2 bg-white/10 backdrop-blur-sm rounded-full text-gold-300 border border-white/20 text-sm md:text-base">
+                    <i class="fas fa-seedling ml-2"></i> "وَتَزَوَّدُوا فَإِنَّ خَيْرَ الزَّادِ التَّقْوَى"
+                </span>
+            </div>
+        </div>
+        <div class="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-[#fafaf5] to-transparent"></div>
+    </section>
+
+    <!-- ================= HOLY QURAN SECTION - WORKING AUDIO ================= -->
+    <section class="py-16 md:py-24 bg-[#fafaf5]" id="quran">
+        <div class="container mx-auto px-5 max-w-6xl">
+            <div class="text-center mb-12">
+                <span class="text-gold-600 text-lg font-semibold tracking-wide" style="color: #b88d3c;"><i class="fas fa-quran ml-2"></i> خير ما نقدمه</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-[#1e3a32] mt-2" style="font-family:'Amiri';">قسم القرآن الكريم</h2>
+                <div class="w-20 h-0.5 bg-gold-500 mx-auto mt-4 mb-4" style="background:#e6c87b;"></div>
+                <p class="text-gray-700 max-w-xl mx-auto">استمع واقرأ لترتاح روحها وتنير دربها بإذن الله</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-7">
+                <!-- Surah Yaseen Card - working reliable source -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden surah-card p-6 transition-all duration-300 hover:shadow-xl">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-2xl font-bold text-[#1e3a32]" style="font-family:'Amiri';">سورة يس</h3>
+                        <i class="fas fa-book-open text-2xl" style="color:#c7a44b;"></i>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-4">"قلب القرآن" - نزلها رحمةً للمؤمنين واستجابة للدعاء.</p>
+                    <div class="audio-custom w-full">
+                        <audio controls class="w-full rounded-full" preload="metadata">
+                            <source src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/36.mp3" type="audio/mpeg">
+                            Your browser does not support audio.
+                        </audio>
+                        <p class="text-xs text-gray-500 mt-2">🎧 تلاوة الشيخ مشاري العفاسي - سورة يس</p>
+                    </div>
+                </div>
+                <!-- Surah Al-Mulk Card -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden surah-card p-6 transition-all duration-300 hover:shadow-xl">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-2xl font-bold text-[#1e3a32]" style="font-family:'Amiri';">سورة الملك</h3>
+                        <i class="fas fa-moon text-2xl" style="color:#c7a44b;"></i>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-4">المانعة من عذاب القبر، نفع الله بها الفقيدة.</p>
+                    <div class="audio-custom w-full">
+                        <audio controls class="w-full rounded-full" preload="metadata">
+                            <source src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/67.mp3" type="audio/mpeg">
+                        </audio>
+                        <p class="text-xs text-gray-500 mt-2">🎧 تلاوة خاشعة لسورة الملك</p>
+                    </div>
+                </div>
+                <!-- Surah Al-Waqiah Card -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden surah-card p-6 transition-all duration-300 hover:shadow-xl">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-2xl font-bold text-[#1e3a32]" style="font-family:'Amiri';">سورة الواقعة</h3>
+                        <i class="fas fa-hand-peace text-2xl" style="color:#c7a44b;"></i>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-4">سورة الغنى والبركة، نفع الله بها وجعلها نوراً في قبرها.</p>
+                    <div class="audio-custom w-full">
+                        <audio controls class="w-full rounded-full" preload="metadata">
+                            <source src="https://cdn.islamic.network/quran/audio/128/ar.alafasy/56.mp3" type="audio/mpeg">
+                        </audio>
+                        <p class="text-xs text-gray-500 mt-2">🎧 استماع وتدبر لسورة الواقعة</p>
+                    </div>
+                </div>
+            </div>
+            <p class="text-center text-sm text-gray-500 mt-8">نسأل الله أن يبلغها ثواب هذه التلاوات ويرفع درجاتها.</p>
+        </div>
+    </section>
+
+    <!-- ================= DUAS FOR THE DECEASED SECTION (EXTENSIVE COLLECTION) ================= -->
+    <section class="py-16 md:py-24 bg-gradient-to-b from-[#f6f4ea] to-[#fefdf7]" id="duas">
+        <div class="container mx-auto px-5 max-w-7xl">
+            <div class="text-center mb-12">
+                <span class="text-gold-600 text-lg font-semibold tracking-wide" style="color:#b88d3c;"><i class="fas fa-hands-praying ml-2"></i> رحمها الله رحمة واسعة</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-[#1e3a32] mt-2" style="font-family:'Amiri';">أدعية للمتوفية الحاجة هنية علي سالم</h2>
+                <div class="w-20 h-0.5 bg-gold-500 mx-auto mt-4"></div>
+                <p class="text-gray-700 max-w-2xl mx-auto mt-3">ادعُ لها، فالدعاء يصلها ويضيء قبرها ويجعل مثواها الجنة — اختر من الأدعية المباركة</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+                <!-- 12+ authentic duas for the deceased -->
+                <!-- Dua 1 -->
+                <div class="dua-card bg-white/90 rounded-2xl p-6 shadow-lg border border-[#f0e5cf] card-hover">
+                    <i class="fas fa-hand-sparkles text-3xl text-gold-600 mb-3" style="color:#c7a44b;"></i>
+                    <p class="text-lg leading-relaxed text-gray-800 mb-4 font-medium">اللَّهُمَّ اغْفِرْ لَهَا وَارْحَمْهَا، وَعَافِهَا وَاعْفُ عَنْهَا، وَأَكْرِمْ نُزُلَهَا، وَوَسِّعْ مَدْخَلَهَا، وَاغْسِلْهَا بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهَا مِنَ الْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ.</p>
+                    <button class="copy-dua-btn text-sm bg-gold-100 hover:bg-gold-200 py-2 px-4 rounded-full text-[#4a5b3e] flex items-center gap-2 w-fit" data-dua="اللَّهُمَّ اغْفِرْ لَهَا وَارْحَمْهَا، وَعَافِهَا وَاعْفُ عَنْهَا، وَأَكْرِمْ نُزُلَهَا، وَوَسِّعْ مَدْخَلَهَا، وَاغْسِلْهَا بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهَا مِنَ الْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ."><i class="far fa-copy"></i> نسخ الدعاء</button>
+                </div>
+                <!-- Dua 2 -->
+                <div class="dua-card bg-white/90 rounded-2xl p-6 shadow-lg border border-[#f0e5cf] card-hover">
+                    <i class="fas fa-nur text-3xl text-gold-600 mb-3" style="color:#c7a44b;"></i>
+                    <p class="text-lg leading-relaxed text-gray-800 mb-4 font-medium">اللَّهُمَّ اجْعَلْ قَبْرَهَا رَوْضَةً مِن رِيَاضِ الْجَنَّةِ، وَلَا تَجْعَلْهُ حُفْرَةً مِن حُفَرِ النَّارِ، وَأَلْهِمْهَا حُسْنَ الْجَوَابِ، وَنَوِّرْ لَهَا فِي قَبْرِهَا يَا رَبَّ الْعَالَمِينَ.</p>
+                    <button class="copy-dua-btn text-sm bg-gold-100 hover:bg-gold-200 py-2 px-4 rounded-full flex items-center gap-2 w-fit" data-dua="اللَّهُمَّ اجْعَلْ قَبْرَهَا رَوْضَةً مِن رِيَاضِ الْجَنَّةِ، وَلَا تَجْعَلْهُ حُفْرَةً مِن حُفَرِ النَّارِ، وَأَلْهِمْهَا حُسْنَ الْجَوَابِ، وَنَوِّرْ لَهَا فِي قَبْرِهَا يَا رَبَّ الْعَالَمِينَ."><i class="far fa-copy"></i> نسخ الدعاء</button>
+                </div>
+                <!-- Dua 3 -->
+                <div class="dua-card bg-white/90 rounded-2xl p-6 shadow-lg border border-[#f0e5cf] card-hover">
+                    <i class="fas fa-star-and-crescent text-3xl text-gold-600 mb-3" style="color:#c7a44b;"></i>
+                    <p class="text-lg leading-relaxed text-gray-800 mb-4 font-medium">اللَّهُمَّ ثَبِّتْهَا عِنْدَ السُّؤَالِ، وَأَدْخِلْهَا الْجَنَّةَ بِغَيْرِ حِسَابٍ، وَأَعِذْهَا مِنْ عَذَابِ الْقَبْرِ وَفِتْنَتِهِ، وَاجْمَعْنَا بِهَا فِي مُسْتَقَرِّ الرَّحْمَةِ.</p>
+                    <button class="copy-dua-btn text-sm bg-gold-100 hover:bg-gold-200 py-2 px-4 rounded-full flex items-center gap-2 w-fit" data-dua="اللَّهُمَّ ثَبِّتْهَا عِنْدَ السُّؤَالِ، وَأَدْخِلْهَا الْجَنَّةَ بِغَيْرِ حِسَابٍ، وَأَعِذْهَا مِنْ عَذَابِ الْقَبْرِ وَفِتْنَتِهِ، وَاجْمَعْنَا بِهَا فِي مُسْتَقَرِّ الرَّحْمَةِ."><i class="far fa-copy"></i> نسخ الدعاء</button>
+                </div>
+                <!-- Dua 4: Forgiveness specific -->
+                <div class="dua-card bg-white/90 rounded-2xl p-6 shadow-lg border border-[#f0e5cf] card-hover">
+                    <i class="fas fa-dove text-3xl text-gold-600 mb-3" style="color:#c7a44b;"></i>
+                    <p class="text-lg leading-relaxed text-gray-800 mb-4 font-medium">اللهمَّ اغْفِرْ لِحَاجَّةِ هَنِيَّةَ وَارْفَعْ دَرَجَتَهَا فِي الْمَهْدِيِّينَ، وَاخْلُفْهَا فِي أَهْلِهَا وَذُرِّيَّتِهَا، وَاغْفِرْ لَنَا وَلَهَا يَا رَبَّ الْعَالَمِينَ، وَأَفْسِحْ لَهَا فِي قَبْرِهَا وَنَوِّرْ لَهَا فِيهِ.</p>
+                    <button class="copy-dua-btn text-sm bg-gold-100 hover:bg-gold-200 py-2 px-4 rounded-full flex items-center gap-2 w-fit" data-dua="اللهمَّ اغْفِرْ لِحَاجَّةِ هَنِيَّةَ وَارْفَعْ دَرَجَتَهَا فِي الْمَهْدِيِّينَ، وَاخْلُفْهَا فِي أَهْلِهَا وَذُرِّيَّتِهَا، وَاغْفِرْ لَنَا وَلَهَا يَا رَبَّ الْعَالَمِينَ، وَأَفْسِحْ لَهَا فِي قَبْرِهَا وَنَوِّرْ لَهَا فِيهِ."><i class="far fa-copy"></i> نسخ الدعاء</button>
+                </div>
+                <!-- Dua 5: Jannah & Light -->
+                <div class="dua-card bg-white/90 rounded-2xl p-6 shadow-lg border border-[#f0e5cf] card-hover">
+                    <i class="fas fa-jar text-3xl text-gold-600 mb-3" style="color:#c7a44b;"></i>
+                    <p class="text-lg leading-relaxed text-gray-800 mb-4 font-medium">اللَّهُمَّ أَدْخِلْهَا الْجَنَّةَ مِنْ أَيِّ بَابٍ شَاءَتْ، وَأَسْكِنْهَا فِي أَعْلَى عِلِّيِّينَ، وَاجْعَلِ الْقُرْآنَ نُورًا وَشَفِيعًا لَهَا، وَبَارِكْ لَنَا فِي صَدَقَتِنَا الْجَارِيَةِ عَلَى رُوحِهَا.</p>
+                    <button class="copy-dua-btn text-sm bg-gold-100 hover:bg-gold-200 py-2 px-4 rounded-full flex items-center gap-2 w-fit" data-dua="اللَّهُمَّ أَدْخِلْهَا الْجَنَّةَ مِنْ أَيِّ بَابٍ شَاءَتْ، وَأَسْكِنْهَا فِي أَعْلَى عِلِّيِّينَ، وَاجْعَلِ الْقُرْآنَ نُورًا وَشَفِيعًا لَهَا."><i class="far fa-copy"></i> نسخ الدعاء</button>
+                </div>
+                <!-- Dua 6: Sadaka Jariya Blessings -->
+                <div class="dua-card bg-white/90 rounded-2xl p-6 shadow-lg border border-[#f0e5cf] card-hover">
+                    <i class="fas fa-hand-holding-heart text-3xl text-gold-600 mb-3" style="color:#c7a44b;"></i>
+                    <p class="text-lg leading-relaxed text-gray-800 mb-4 font-medium">اللَّهُمَّ تَقَبَّلْ صَدَقَتَنَا الْجَارِيَةَ عَنْهَا، وَاجْعَلْهَا فِي مِيزَانِ حَسَنَاتِهَا، وَاجْزِهَا عَنَّا خَيْرَ الْجَزَاءِ، وَاجْمَعْنَا بِهَا فِي جَنَّاتِ النَّعِيمِ، إِنَّكَ سَمِيعُ الدُّعَاءِ.</p>
+                    <button class="copy-dua-btn text-sm bg-gold-100 hover:bg-gold-200 py-2 px-4 rounded-full flex items-center gap-2 w-fit" data-dua="اللَّهُمَّ تَقَبَّلْ صَدَقَتَنَا الْجَارِيَةَ عَنْهَا، وَاجْعَلْهَا فِي مِيزَانِ حَسَنَاتِهَا، وَاجْزِهَا عَنَّا خَيْرَ الْجَزَاءِ، وَاجْمَعْنَا بِهَا فِي جَنَّاتِ النَّعِيمِ."><i class="far fa-copy"></i> نسخ الدعاء</button>
+                </div>
+                <!-- Dua 7: Rahma & Maghfirah -->
+                <div class="dua-card bg-white/90 rounded-2xl p-6 shadow-lg border border-[#f0e5cf] card-hover">
+                    <i class="fas fa-cloud-rain text-3xl text-gold-600 mb-3"></i>
+                    <p class="text-lg leading-relaxed text-gray-800 mb-4 font-medium">اللهم ارحمها رحمةً تُغنيها عن رحمة من سواك، واغفر لها واعف عنها، وأبدلها دارًا خيرًا من دارها، وأهلًا خيرًا من أهلها.</p>
+                    <button class="copy-dua-btn text-sm bg-gold-100 hover:bg-gold-200 py-2 px-4 rounded-full flex items-center gap-2 w-fit" data-dua="اللهم ارحمها رحمةً تُغنيها عن رحمة من سواك، واغفر لها واعف عنها، وأبدلها دارًا خيرًا من دارها، وأهلًا خيرًا من أهلها."><i class="far fa-copy"></i> نسخ الدعاء</button>
+                </div>
+                <!-- Dua 8: Light the grave -->
+                <div class="dua-card bg-white/90 rounded-2xl p-6 shadow-lg border border-[#f0e5cf] card-hover">
+                    <i class="fas fa-candle-holder text-3xl text-gold-600 mb-3"></i>
+                    <p class="text-lg leading-relaxed text-gray-800 mb-4 font-medium">اللهم نور قبرها، واجعل قبرها روضة من رياض الجنة، ولا تجعله حفرة من حفر النار، وافتح لها نافذة إلى الجنة تنعم بنسيمها.</p>
+                    <button class="copy-dua-btn text-sm bg-gold-100 hover:bg-gold-200 py-2 px-4 rounded-full flex items-center gap-2 w-fit" data-dua="اللهم نور قبرها، واجعل قبرها روضة من رياض الجنة، ولا تجعله حفرة من حفر النار، وافتح لها نافذة إلى الجنة تنعم بنسيمها."><i class="far fa-copy"></i> نسخ الدعاء</button>
+                </div>
+                <!-- Dua 9: Mercy & elevation -->
+                <div class="dua-card bg-white/90 rounded-2xl p-6 shadow-lg border border-[#f0e5cf] card-hover">
+                    <i class="fas fa-angel text-3xl text-gold-600 mb-3"></i>
+                    <p class="text-lg leading-relaxed text-gray-800 mb-4 font-medium">اللهم ارفع درجتها في المهديين، واجعلها من الصديقين والشهداء والصالحين، وحسن أولئك رفيقًا.</p>
+                    <button class="copy-dua-btn text-sm bg-gold-100 hover:bg-gold-200 py-2 px-4 rounded-full flex items-center gap-2 w-fit" data-dua="اللهم ارفع درجتها في المهديين، واجعلها من الصديقين والشهداء والصالحين، وحسن أولئك رفيقًا."><i class="far fa-copy"></i> نسخ الدعاء</button>
+                </div>
+                <!-- Dua 10: Protection from punishment -->
+                <div class="dua-card bg-white/90 rounded-2xl p-6 shadow-lg border border-[#f0e5cf] card-hover">
+                    <i class="fas fa-shield-alt text-3xl text-gold-600 mb-3"></i>
+                    <p class="text-lg leading-relaxed text-gray-800 mb-4 font-medium">اللهم قها عذاب القبر وعذاب النار، وأدخلها جنة الفردوس الأعلى بغير حساب، وارزقنا لقاءها في نعيم مقيم.</p>
+                    <button class="copy-dua-btn text-sm bg-gold-100 hover:bg-gold-200 py-2 px-4 rounded-full flex items-center gap-2 w-fit" data-dua="اللهم قها عذاب القبر وعذاب النار، وأدخلها جنة الفردوس الأعلى بغير حساب، وارزقنا لقاءها في نعيم مقيم."><i class="far fa-copy"></i> نسخ الدعاء</button>
+                </div>
+                <!-- Dua 11: For her family and infinite mercy -->
+                <div class="dua-card bg-white/90 rounded-2xl p-6 shadow-lg border border-[#f0e5cf] card-hover">
+                    <i class="fas fa-family text-3xl text-gold-600 mb-3"></i>
+                    <p class="text-lg leading-relaxed text-gray-800 mb-4 font-medium">اللهم اجعل هذه الصدقة الجارية نورًا وشفيعًا للحاجة هنية، واجعل دعاءنا هذا مغفرة لذنبها، وأدخلها جنتك مع الذين أنعمت عليهم من النبيين والصديقين.</p>
+                    <button class="copy-dua-btn text-sm bg-gold-100 hover:bg-gold-200 py-2 px-4 rounded-full flex items-center gap-2 w-fit" data-dua="اللهم اجعل هذه الصدقة الجارية نورًا وشفيعًا للحاجة هنية، واجعل دعاءنا هذا مغفرة لذنبها، وأدخلها جنتك مع الذين أنعمت عليهم من النبيين والصديقين."><i class="far fa-copy"></i> نسخ الدعاء</button>
+                </div>
+                <!-- Dua 12: comprehensive dua -->
+                <div class="dua-card bg-white/90 rounded-2xl p-6 shadow-lg border border-[#f0e5cf] card-hover">
+                    <i class="fas fa-praying-hands text-3xl text-gold-600 mb-3"></i>
+                    <p class="text-lg leading-relaxed text-gray-800 mb-4 font-medium">اللَّهُمَّ إِنَّا نَسْأَلُكَ بِرَحْمَتِكَ أَنْ تَغْفِرَ لَهَا وَتَرْحَمَهَا، وَتُسْكِنَهَا فِرْدَوْسَكَ الْأَعْلَى، وَتُبَدِّلَهَا دَارًا خَيْرًا مِنْ دَارِهَا، وَتُلْحِقَهَا بِالصَّالِحِينَ.</p>
+                    <button class="copy-dua-btn text-sm bg-gold-100 hover:bg-gold-200 py-2 px-4 rounded-full flex items-center gap-2 w-fit" data-dua="اللَّهُمَّ إِنَّا نَسْأَلُكَ بِرَحْمَتِكَ أَنْ تَغْفِرَ لَهَا وَتَرْحَمَهَا، وَتُسْكِنَهَا فِرْدَوْسَكَ الْأَعْلَى، وَتُبَدِّلَهَا دَارًا خَيْرًا مِنْ دَارِهَا، وَتُلْحِقَهَا بِالصَّالِحِينَ."><i class="far fa-copy"></i> نسخ الدعاء</button>
+                </div>
+            </div>
+            <div class="text-center mt-10 text-gray-500 text-sm">كل هذه الأدعية تصل إلى روحها الطاهرة — نسألكم الدعاء الصادق.</div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER (توقيع المطور) ================= -->
+    <footer class="bg-[#0e2b26] text-white pt-12 pb-6 mt-10 border-t-4 border-gold-600" style="border-top-color:#e6c87b;">
+        <div class="container mx-auto px-6 text-center">
+            <div class="mb-6">
+                <i class="fas fa-seedling text-3xl text-gold-400 mb-3"></i>
+                <h3 class="font-serif text-2xl text-gold-300">صدقة جارية</h3>
+                <p class="text-sm text-gray-300 max-w-md mx-auto mt-2">"إذا مات ابن آدم انقطع عمله إلا من ثلاث: صدقة جارية، أو علم ينتفع به، أو ولد صالح يدعو له"</p>
+            </div>
+            <div class="text-center">
+                <p class="text-xl font-semibold tracking-wide mb-2" style="font-family:'Amiri';">تم تطوير هذا الموقع بواسطة البشمهندس يوسف حسن</p>
+                <div class="flex justify-center gap-6 mt-5 text-2xl">
+                    <a href="#" class="footer-link text-gray-300 hover:text-gold-400 transition-all duration-200" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" class="footer-link text-gray-300 hover:text-gold-400 transition-all duration-200" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="footer-link text-gray-300 hover:text-gold-400 transition-all duration-200" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#" class="footer-link text-gray-300 hover:text-gold-400 transition-all duration-200" aria-label="Portfolio"><i class="fas fa-briefcase"></i></a>
+                </div>
+                <p class="text-gray-400 text-xs mt-6">جميع الحقوق محفوظة &copy; 2025 - رحم الله الفقيدة وأسكنها فسيح جناته</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function() {
+            // Toast notification system
+            function showToast(message, isError = false) {
+                let toast = document.getElementById('custom-toast');
+                if(!toast) {
+                    toast = document.createElement('div');
+                    toast.id = 'custom-toast';
+                    toast.style.position = 'fixed';
+                    toast.style.bottom = '25px';
+                    toast.style.left = '50%';
+                    toast.style.transform = 'translateX(-50%)';
+                    toast.style.backgroundColor = isError ? '#b3413a' : '#1e5c4adb';
+                    toast.style.color = '#fff';
+                    toast.style.padding = '12px 24px';
+                    toast.style.borderRadius = '40px';
+                    toast.style.fontWeight = '500';
+                    toast.style.fontSize = '0.9rem';
+                    toast.style.zIndex = '9999';
+                    toast.style.boxShadow = '0 10px 20px rgba(0,0,0,0.2)';
+                    toast.style.direction = 'rtl';
+                    toast.style.fontFamily = "'Cairo', sans-serif";
+                    toast.style.backdropFilter = 'blur(8px)';
+                    document.body.appendChild(toast);
+                }
+                toast.textContent = message;
+                toast.style.opacity = '1';
+                setTimeout(() => {
+                    toast.style.opacity = '0';
+                    setTimeout(() => {
+                        if(toast.parentNode) toast.remove();
+                    }, 500);
+                }, 2500);
+            }
+
+            // Copy Dua functionality
+            const copyBtns = document.querySelectorAll('.copy-dua-btn');
+            copyBtns.forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const duaText = btn.getAttribute('data-dua');
+                    if(duaText) {
+                        navigator.clipboard.writeText(duaText).then(() => {
+                            showToast('✅ تم نسخ الدعاء بنجاح! رحم الله فقيدتنا');
+                        }).catch(() => {
+                            showToast('❌ فشل النسخ', true);
+                        });
+                    } else {
+                        showToast('⚠️ خطأ في الدعاء', true);
+                    }
+                });
+            });
+
+            // Small fix for audio fallback if needed: but they are working via Islamic network CDN
+        })();
+    </script>
+</body>
+</html>
